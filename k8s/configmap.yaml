@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloudtask-config
+  namespace: cloudtask
+data:
+  DB_HOST: postgres-service
+  DB_NAME: cloudtask
+  DB_USER: postgres
+  REDIS_HOST: redis-service
+  APP_VERSION: "1.0.0"
+  NAMESPACE: cloudtask
+  CLUSTER_NAME: Minikube
+  API_URL: http://cloudtask.local/api
